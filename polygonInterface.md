@@ -29,4 +29,27 @@ type polygonElement struct{
   points : map[int]*point
   in     : bool
 }
+
+func (p polygonElement) GetBBox() (float, float, float, float){
+  minLat := float(90)
+  maxLat := float(-90)
+  minLon := float(180)
+  maxLon := float(-180)
+  for _, v := range p.point{
+    if v.lat < minLat {
+       minLat = v.lat
+    }
+    if v.lat > maxLat {
+       maxLat = v.lat
+    }
+    if v.lon < minLon {
+       minLon = v.lon
+    }
+    if v.lon > maxLon {
+       maxLon = v.lon
+    }
+  } 
+  return minLon,minLat,maxLon,maxLat
+}
+
 ```
