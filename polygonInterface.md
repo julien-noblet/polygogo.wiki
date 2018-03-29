@@ -16,12 +16,17 @@ func (p point) Valid() (error){
 
 # Polygon
 ```go
+// Polygon contains all sub-polygons
+// it should contain at least 1 polygonElement with in=true
 type polygon struct{
-  polygons : []polygonElement
+  polygons : []*polygonElement
 }
 
+// polygonElement is a simple polygon.
+// It contains points (at least 4 since first and last have to be identicals)
+// if `in` is true, there is a positive polygon, else it's a negative.
 type polygonElement struct{
-  points : map[int]point
+  points : map[int]*point
   in     : bool
 }
 ```
