@@ -1,10 +1,10 @@
-[First Idea](# First Idea)
+[First Idea](#first_idea)
 
-[With Orb](# Use Orb)
+[With Orb](#use-orb)
 
 ***
 
-# First Idea
+# [First Idea](#first_idea)
 
 ## Point
 ```go
@@ -63,7 +63,7 @@ func (p polygonElement) GetBBox() (float, float, float, float){
 ```
 
 ***
-# Use Orb
+# [Use Orb](#use-orb)
 
 Using Polygon from github.com/paulmach/orb seems to be an another good idea...
 Well tested and managed.
