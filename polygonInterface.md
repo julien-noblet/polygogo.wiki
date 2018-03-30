@@ -1,4 +1,12 @@
-# Point
+[First Idea](# First Idea)
+
+[With Orb](# Use Orb)
+
+***
+
+# First Idea
+
+## Point
 ```go
 type point struct{
   lat : float
@@ -14,7 +22,7 @@ func (p point) Valid() (error){
 }
 ```
 
-# Polygon
+## Polygon
 ```go
 // Polygon contains all sub-polygons
 // it should contain at least 1 polygonElement with in=true
@@ -53,3 +61,10 @@ func (p polygonElement) GetBBox() (float, float, float, float){
 }
 
 ```
+
+***
+# Use Orb
+
+Using Polygon from github.com/paulmach/orb seems to be an another good idea...
+Well tested and managed.
+I must add some features but it could be ok :smile:
